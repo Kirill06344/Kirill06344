@@ -1,22 +1,24 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Kirill Bazhenov, Go backend engineer" width="100%">
-</p>
+### Kirill Bazhenov
 
-I build backend and platform services in Go, mostly around authentication, and tooling for AI agents.
+Backend engineer working in Go, with 4 years of commercial experience. I build authentication and platform services, and tooling for AI agents.
 
-- **Auth and identity:** session management, JWT with key rotation, OIDC, Keycloak
-- **Backend services:** gRPC APIs, PostgreSQL, Redis, Kafka, metrics and dashboards
-- **AI tooling:** MCP servers in Python, tools and guardrails for LLM agents
+**What I work on**
+
+- **Auth and identity:** session management, JWT with automatic key rotation, OIDC and Keycloak integration, password storage
+- **Backend services:** gRPC APIs, pricing and billing logic, event processing with Kafka, caching with Redis
+- **AI tooling:** MCP servers in Python, agent plugins, human approval for risky actions
 - **Web3:** Gnosis Safe wallets, prediction market data, real-time prices over WebSocket
+- **Developer tooling:** test coverage checks in CI, shared metrics libraries, Grafana dashboards
 
-<p align="center">
-  <img src="assets/stack.svg" alt="Go, Python, gRPC, PostgreSQL, Redis, Kafka, MongoDB, Docker, Kubernetes, Prometheus, Grafana" width="100%">
-</p>
+**Stack**
 
-<p align="center">
-  <a href="https://t.me/kirill06344">Telegram</a> &nbsp;|&nbsp;
-  <a href="https://www.linkedin.com/in/kirill-bazhenov-a41147319">LinkedIn</a> &nbsp;|&nbsp;
-  <a href="mailto:kirill12093@gmail.com">kirill12093@gmail.com</a>
-</p>
+- **Languages:** Go, Python
+- **Data:** PostgreSQL, Redis, MongoDB, Kafka
+- **Infrastructure:** Docker, Kubernetes, Helm, Jenkins, GitLab CI
+- **Observability:** Prometheus, Grafana
 
-<p align="center"><sub>Most of my work is in private company repositories.</sub></p>
+**Contact**
+
+[Telegram](https://t.me/kirill06344) · [LinkedIn](https://www.linkedin.com/in/kirill-bazhenov-a41147319) · [kirill12093@gmail.com](mailto:kirill12093@gmail.com)
+
+<sub>Most of my work is in private company repositories.</sub>
